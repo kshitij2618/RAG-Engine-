@@ -1,0 +1,20 @@
+ # Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+venv/
+ENV/
+env/
+.env
+
+# Project Specific Data Caches
+# Ignores files inside these directories but keeps the structure if needed
+data/uploaded/*
+embeddings/*
+
+# Operating System Files
+.DS_Store
+Thumbs.db
