@@ -35,6 +35,9 @@ rag_prj/
 └── requirements.txt        #libraries configuration
 ```
 ---
+# NOTE: !!!
+### create your own data/ uploaded and embeddings folder or this code would not work```
+
 ## Technical Stack
 
 * **User Interface:** Streamlit (Custom HTML/CSS Injection)
